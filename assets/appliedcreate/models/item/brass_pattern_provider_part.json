@@ -1,0 +1,8 @@
+{
+  "parent": "ae2:item/cable_interface",
+  "textures": {
+    "sides": "appliedcreate:part/brass_pattern_provider_sides",
+    "back": "appliedcreate:part/brass_pattern_provider_back",
+    "front": "appliedcreate:part/brass_pattern_provider"
+  }
+}

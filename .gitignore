@@ -1,0 +1,16 @@
+# Build output
+dist/
+*.zip
+*.7z
+*.rar
+
+# Merge / download artifacts
+.ae2-merge-output
+*.etag
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

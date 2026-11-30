@@ -1,0 +1,20 @@
+{
+    "appwebterminal.button.done":  "ǝuoᗡ",
+    "appwebterminal.gui.me_network_offline":  "ǝuıןɟɟO",
+    "appwebterminal.gui.me_network_online":  "ǝuıןuO",
+    "appwebterminal.hint.name":  " :ǝɯɐN",
+    "appwebterminal.hint.password":  " :pɹoʍssɐԀ",
+    "appwebterminal.message.render_complete":  "˙ǝʇǝןdɯoɔ ɹǝpuǝᴚ",
+    "appwebterminal.message.rendering":  "˙buıʞɹoʍ ʎןʇuǝɹɹnɔ sı ɹǝɹǝpuǝɹ Ɐ",
+    "appwebterminal.message.started":  "˙ɹǝɹǝpuǝɹ pǝʇɹɐʇS",
+    "appwebterminal.screen.title":  "ןɐuıɯɹǝ⟘ qǝM ƎW",
+    "block.appwebterminal.web_terminal":  "ןɐuıɯɹǝ⟘ qǝM ƎW",
+    "config.appwebterminal.option.assetsSource":  "ǝɔɹnoS sʇǝssⱯ",
+    "config.appwebterminal.option.backendWebsocketEndpoint":  "ʇuıodpuƎ ʇǝʞɔosqǝM puǝʞɔɐᗺ",
+    "config.appwebterminal.option.frontendTitle":  "ǝןʇı⟘ puǝʇuoɹℲ",
+    "config.appwebterminal.option.httpPort":  "ʇɹoԀ dʇʇH",
+    "config.appwebterminal.option.needPinInLanguage":  "ǝbɐnbuɐꞀ uI uıԀ pǝǝN",
+    "config.screen.appwebterminal":  "sbuıʇʇǝS ןɐuıɯɹǝ⟘qǝMpǝıןddⱯ",
+    "item.appwebterminal.cable_web_terminal":  "ןɐuıɯɹǝ⟘ qǝM ƎW",
+    "itemGroup.appwebterminal.applied_web_terminal":  "ןɐuıɯɹǝ⟘ qǝM pǝıןddⱯ"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema.json",
+  "widgets": {
+    "modifyType": {
+      "left": 121,
+      "bottom": 159
+    },
+    "modify1": {
+      "left": 121,
+      "bottom": 149
+    },
+    "modify2": {
+      "left": 121,
+      "bottom": 138
+    },
+    "modify3": {
+      "left": 121,
+      "bottom": 127
+    },
+    "modify4": {
+      "left": 95,
+      "bottom": 149
+    },
+    "modify5": {
+      "left": 95,
+      "bottom": 138
+    },
+    "modify6": {
+      "left": 95,
+      "bottom": 127
+    }
+  }
+}

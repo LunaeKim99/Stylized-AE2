@@ -1,0 +1,78 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "common/player_inventory.json", "common/toolbox.json"],
+  "background": {
+    "texture": "guis/pattern_provider_plus.png",
+    "textureHeight": 256,
+    "textureWidth": 256,
+    "srcRect": [0, 0, 193, 243]
+  },
+  "slots": {
+    "ENCODED_PATTERN": {
+      "left": 8,
+      "top": 42,
+      "grid": "BREAK_AFTER_9COLS"
+    },
+    "STORAGE": {
+      "left": 8,
+      "top": 127,
+      "grid": "HORIZONTAL"
+    },
+	"TOOLBOX": {
+      "$comment": "Only relevant if the toolbox is present (i.e. network tool)",
+      "bottom": 86,
+      "right": 18,
+      "grid": "BREAK_AFTER_3COLS"
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "gui.mae2a.pattern_provider_plus"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    },
+    "interface_config": {
+      "text": {
+        "translate": "gui.ae2.Patterns"
+      },
+      "position": {
+        "left": 8,
+        "top": 31
+      }
+    },
+    "interface_stored_items": {
+      "text": {
+        "translate": "gui.ae2.ReturnInventory"
+      },
+      "position": {
+        "left": 8,
+        "top": 116
+      }
+    }
+  },
+  "widgets": {
+    "openPriority": {
+      "left": 169,
+      "top": -5
+    },
+    "lockReason": {
+      "left": 5,
+      "top": 15
+    },
+    "scroll_bar": {
+      "left": 174,
+      "top": 42
+    },
+	"toolbox": {
+      "$comment": "The toolbox found on some screens",
+      "right": 19,
+      "bottom": 92,
+      "width": 59,
+      "height": 66
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "./smithing_table_pattern_base",
+    "layer1": "./smithing_table_pattern_led"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "./stonecutting_pattern_base",
+    "layer1": "./stonecutting_pattern_led"
+  }
+}

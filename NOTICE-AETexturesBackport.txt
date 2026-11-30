@@ -1,0 +1,109 @@
+
+This resourcepack used assets files from:
+
+--------------------------------------------------
+
+Applied Energistics 2
+
+(c) 2020, Ridanisaurus Rid, (c) 2013 - 2020 AlgorithmX2 et al
+https://appliedenergistics.github.io/
+https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2
+https://github.com/AppliedEnergistics/Applied-Energistics-2
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Advanced AE
+
+https://www.curseforge.com/minecraft/mc-mods/advancedae
+https://github.com/pedroksl/AdvancedAE
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE2 Network Analyzer
+https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser
+https://github.com/GlodBlock/ExtendedAE
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Applied Mekanistics
+
+https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics
+https://github.com/AppliedEnergistics/Applied-Mekanistics
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Applied Botania
+
+https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon
+https://github.com/ramidzkh/Applied-Botanics
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AppliedE
+
+https://curseforge.com/minecraft/mc-mods/appliede
+https://github.com/62832/AppliedE/
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Ars Energistique
+
+https://curseforge.com/minecraft/mc-mods/ars-energistique
+https://github.com/62832/ArsEnergistique
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Applied Flux
+
+https://www.curseforge.com/minecraft/mc-mods/applied-flux
+https://github.com/GlodBlock/ExtendedAE/tree/appflux/1.21.1-neoforge
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE2 Import Export Card
+
+https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card
+https://github.com/starforcraft/AE2-Import-Export-Card
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE Infinity Booster
+
+https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster
+https://github.com/Hexeption/AEInfinityBooster
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE2 Things
+
+https://www.curseforge.com/minecraft/mc-mods/ae2things
+https://github.com/ProjectET/AE2Things
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE2 MEGA Things
+
+https://www.curseforge.com/minecraft/mc-mods/ae2-mega-things
+https://github.com/Lapis256/AE2MEGAThings
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+AE Wireless Terminal Library
+
+https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals
+https://github.com/Mari023/AE2WirelessTerminalLibrary
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Extended AE
+
+https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider
+https://github.com/GlodBlock/ExtendedAE/tree/1.21.1-neoforge
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Fullblock Energistics
+
+https://www.curseforge.com/minecraft/mc-mods/fullblock-energistics
+https://github.com/62832/Fullblock-Energistics
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+MEGA Cells
+
+https://www.curseforge.com/minecraft/mc-mods/mega-cells
+https://github.com/62832/MEGACells
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Me Requester
+
+https://www.curseforge.com/minecraft/mc-mods/merequester
+https://github.com/AlmostReliable/merequester
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+--------------------------------------------------

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "immortalinherit:item/mekanism_upgrade_card"
+  }
+}

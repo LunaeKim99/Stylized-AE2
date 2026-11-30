@@ -1,0 +1,25 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "quantum_crafter_terminal.json",
+    "wtlib/universal_terminal_no_viewcells.json",
+	"common/toolbox.json"
+  ],
+  "widgets": {
+	  "toolbox": {
+      "$comment": "The toolbox found on some screens",
+      "right": 21,
+      "bottom": 90,
+      "width": 59,
+      "height": 66
+    }
+  },
+  "slots": {
+    "TOOLBOX": {
+      "$comment": "Only relevant if the toolbox is present (i.e. network tool)",
+      "bottom": 84,
+      "right": 20,
+      "grid": "BREAK_AFTER_3COLS"
+    }
+  }
+}

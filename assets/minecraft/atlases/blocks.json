@@ -1,0 +1,13 @@
+{
+    "sources":  [
+                    {
+                        "type":  "directory",
+                        "source":  "part",
+                        "prefix":  "part/"
+                    },
+                    {
+                        "type":  "minecraft:single",
+                        "resource":  "appflux:energy/fe"
+                    }
+                ]
+}

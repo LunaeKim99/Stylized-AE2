@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema.json",
+  "slots": {
+    "SMITHING_TABLE_TEMPLATE": {
+      "left": 28,
+      "bottom": 138
+    },
+    "SMITHING_TABLE_BASE": {
+      "left": 46,
+      "bottom": 138
+    },
+    "SMITHING_TABLE_ADDITION": {
+      "left": 64,
+      "bottom": 138
+    },
+    "SMITHING_TABLE_RESULT": {
+      "left": 118,
+      "bottom": 138
+    }
+  }
+}

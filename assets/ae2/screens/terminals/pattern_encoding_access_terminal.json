@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema.json",
+  "includes": [
+    "../common/common.json",
+    "../common/player_inventory.json",
+    "encoding/crafting.json",
+    "encoding/processing.json",
+    "encoding/smithing_table.json",
+    "encoding/stonecutting.json",
+	"../common/toolbox.json"
+  ],
+  "helpTopic": "items-blocks-machines/terminals.md#pattern-access-terminal-ui",
+  "slots": {
+    "BLANK_PATTERN": {
+      "left": 142,
+      "bottom": 163
+    },
+    "ENCODED_PATTERN": {
+      "left": 142,
+      "bottom": 116
+    },
+	"TOOLBOX": {
+      "bottom": 82,
+      "right": 20,
+      "grid": "BREAK_AFTER_3COLS"
+    },
+	"PLAYER_INVENTORY": {
+      "left": 8,
+      "bottom": 82,
+      "grid": "BREAK_AFTER_9COLS"
+    },
+    "PLAYER_HOTBAR": {
+      "left": 8,
+      "bottom": 24,
+      "grid": "HORIZONTAL"
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "gui.ae2peat.PatternEncodingAccessTerminalShort"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    },
+    "crafting_grid_title": {
+      "text": {
+        "translate": "gui.ae2.PatternEncoding"
+      },
+      "position": {
+        "left": 8,
+        "bottom": 175
+      }
+    },
+	"player_inventory_title": {
+      "text": {
+        "translate": "container.inventory"
+      },
+      "position": {
+        "left": 8,
+        "bottom": 93
+      }
+    }
+  },
+  "widgets": {
+    "scrollbar": {
+      "left": 175,
+      "top": 18
+    },
+    "search": {
+      "left": 104,
+      "top": 4,
+      "width": 65,
+      "height": 12
+    },
+    "modeTabButton0": {
+      "left": 174,
+      "bottom": 172,
+      "width": 20,
+      "height": 20
+    },
+    "modeTabButton1": {
+      "left": 174,
+      "bottom": 151,
+      "width": 20,
+      "height": 20
+    },
+    "modeTabButton2": {
+      "left": 174,
+      "bottom": 130,
+      "width": 20,
+      "height": 20
+    },
+    "modeTabButton3": {
+      "left": 174,
+      "bottom": 109,
+      "width": 20,
+      "height": 22
+    },
+    "modePanel0": {
+      "left": 19,
+      "bottom": 150
+    },
+    "modePanel1": {
+      "left": 19,
+      "bottom": 150
+    },
+    "modePanel2": {
+      "left": 19,
+      "bottom": 150
+    },
+    "modePanel3": {
+      "left": 19,
+      "bottom": 150
+    },
+    "modePanel4": {
+      "left": 19,
+      "bottom": 150
+    },
+    "modePanel5": {
+      "left": 19,
+      "bottom": 150
+    },
+    "encodePattern": {
+      "left": 142,
+      "bottom": 142
+    },
+	"toolbox": {
+      "right": 21,
+      "bottom": 88,
+      "width": 59,
+      "height": 66
+    }
+  }
+}

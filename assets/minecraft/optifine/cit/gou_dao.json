@@ -1,0 +1,48 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with _leng",
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "./gou_dao"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [148, -90, 0],
+			"translation": [0, -3.5, -3.25],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [141.75, 90, 0],
+			"translation": [0, -3.75, -3.25],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [106.49, 21.45, -66.59],
+			"translation": [-4.37, 2.95, 1.13],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-81.69, -21.76, -114.75],
+			"translation": [-4.37, 3.2, 2.13],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"ground": {
+			"rotation": [0, 0, 15],
+			"translation": [3.75, 0, 0]
+		},
+		"gui": {
+			"rotation": [0, 0, 10],
+			"translation": [4.75, -2.75, 0],
+			"scale": [1.71, 1.71, 1.71]
+		},
+		"head": {
+			"rotation": [0, 0, -38.5],
+			"translation": [0, 4.75, 0]
+		},
+		"fixed": {
+			"rotation": [-180, 0, -170],
+			"translation": [-5.25, -3, 0],
+			"scale": [1.91, 1.91, 1.91]
+		}
+	}
+}
