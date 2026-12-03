@@ -16,12 +16,12 @@
     },
     "PLAYER_INVENTORY": {
       "left": 8,
-      "bottom": 110,
+      "bottom": 112,
       "grid": "BREAK_AFTER_9COLS"
     },
     "PLAYER_HOTBAR": {
       "left": 8,
-      "bottom": 52,
+      "bottom": 54,
       "grid": "HORIZONTAL"
     }
   },
@@ -41,16 +41,15 @@
       },
       "position": {
         "left": 8,
-        "bottom": 121
+        "bottom": 122
       }
     }
   },
   "widgets": {
     "back": {
-      "left": 152,
-      "top": -5,
-      "width": 20,
-      "height": 20
+      "left": 151,
+      "top": -4,
+      "hideEdge": true
     }
   }
 }

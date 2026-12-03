@@ -11,7 +11,7 @@
   "slots": {
     "BLANK_PATTERN": {
       "left": 147,
-      "bottom": 165
+      "bottom": 161
     },
     "ENCODED_PATTERN": {
       "left": 147,
@@ -34,7 +34,7 @@
       },
       "position": {
         "left": 8,
-        "bottom": 177
+        "bottom": 175
       }
     }
   },
@@ -57,61 +57,61 @@
     },
     "bottom": {
       "texture": "guis/pattern.png",
-      "srcRect": [0, 71, 195, 180]
+      "srcRect": [0, 71, 195, 178]
     }
   },
   "widgets": {
     "modeTabButton0": {
-      "left": 175,
-      "bottom": 174,
-      "width": 22,
-      "height": 22
+      "left": 173,
+      "bottom": 170,
+      "width": 20,
+      "height": 20
     },
     "modeTabButton1": {
-      "left": 175,
-      "bottom": 153,
-      "width": 22,
-      "height": 22
+      "left": 173,
+      "bottom": 150,
+      "width": 20,
+      "height": 20
     },
     "modeTabButton2": {
-      "left": 175,
-      "bottom": 132,
-      "width": 22,
-      "height": 22
+      "left": 173,
+      "bottom": 130,
+      "width": 20,
+      "height": 20
     },
     "modeTabButton3": {
-      "left": 175,
-      "bottom": 111,
-      "width": 22,
+      "left": 173,
+      "bottom": 110,
+      "width": 20,
       "height": 22
     },
     "modePanel0": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "modePanel1": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "modePanel2": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "modePanel3": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "modePanel4": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "modePanel5": {
       "left": 9,
-      "bottom": 166
+      "bottom": 164
     },
     "encodePattern": {
       "left": 147,
-      "bottom": 145
+      "bottom": 142
     }
   }
 }

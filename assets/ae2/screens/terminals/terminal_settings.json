@@ -27,10 +27,8 @@
   },
   "widgets": {
     "back": {
-      "left": 176,
-      "top": -5,
-      "width": 20,
-      "height": 20
+      "right": 22,
+      "top": 0
     },
     "pinAutoCraftedItemsCheckbox": {
       "left": 10,
