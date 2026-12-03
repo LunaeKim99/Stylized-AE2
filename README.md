@@ -162,9 +162,11 @@ lang, sounds and other files stay from the community merge.
   coordinates as blank cyan squares.
 - Namespaces increased from 57 to 59 (`extendedae`, `ae2importexportcard`).
 
-Known issue: the AE2WTLib universal-terminal layout JSONs are from the 15.2.x
-era while the installed AE2WTLib is 15.4.1. This can shift the right-side
-singularity/upgrades widgets. It is a layout issue, not a texture issue.
+AE2WTLib 15.4.1 layout fix: the universal-terminal screen JSONs and the terminal
+`viewCells` widget were aligned to the 15.4.1 layout, including the right-side
+view-cell, singularity and upgrade/add-on card panels. `guis/extra_panels.png`
+and `wtlib/guis/icons.png` now carry the light 9-slice panel art used by those
+widgets.
 
 ## Repository layout
 

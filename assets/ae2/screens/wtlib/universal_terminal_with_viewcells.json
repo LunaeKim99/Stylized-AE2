@@ -5,19 +5,24 @@
   ],
   "widgets": {
     "upgrades": {
+      "$comment": "Replaced by scrollingUpgrades",
+      "left": -9999,
+      "top": -9999
+    },
+    "scrollingUpgrades": {
       "$comment": "The upgrade panel found on some screens",
-      "right": 9,
-      "top": 16
+      "right": -2,
+      "top": 142
     },
     "singularityBackground": {
-      "right": 9,
-      "top": -2
+      "right": -2,
+      "top": 107
     }
   },
   "slots": {
     "AE2WTLIB_SINGULARITY": {
-      "right": 1,
-      "top": 6
+      "right": -10,
+      "top": 115
     }
   }
 }

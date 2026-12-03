@@ -2,8 +2,8 @@
   "$schema": "schema.json",
   "slots": {
     "AE2WTLIB_SINGULARITY": {
-      "right": 1,
-      "top": 6
+      "right": -10,
+      "top": 8
     },
     "TOOLBOX": {
       "$comment": "Only relevant if the toolbox is present (i.e. network tool)",
@@ -21,19 +21,29 @@
         0,
         0,
         32,
-        25
+        32
       ]
     }
   },
   "widgets": {
     "singularityBackground": {
-      "right": 9,
-      "top": -2
+      "right": -2,
+      "top": 0
     },
     "upgrades": {
+      "$comment": "Replaced by scrollingUpgrades",
+      "left": -9999,
+      "top": -9999
+    },
+    "scrollingUpgrades": {
       "$comment": "The upgrade panel found on some screens",
-      "right": 9,
-      "top": 16
+      "right": -2,
+      "top": 33
+    },
+    "upgradeScrollbar": {
+      "$comment": "Positioned by the upgrade panel",
+      "left": 0,
+      "top": 0
     },
     "toolbox": {
       "$comment": "The toolbox found on some screens",
