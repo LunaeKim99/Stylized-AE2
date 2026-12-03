@@ -6,28 +6,28 @@
       "bottom": 163
     },
     "mult2": {
-      "left": 128,
-      "bottom": 154
+      "left": -9999,
+      "top": -9999
     },
     "mult3": {
-      "left": 128,
-      "bottom": 137
+      "left": -9999,
+      "top": -9999
     },
     "mult8": {
-      "left": 128,
-      "bottom": 120
+      "left": -9999,
+      "top": -9999
     },
     "div2": {
-      "left": 99,
-      "bottom": 154
+      "left": -9999,
+      "top": -9999
     },
     "div3": {
-      "left": 99,
-      "bottom": 137
+      "left": -9999,
+      "top": -9999
     },
     "div8": {
-      "left": 99,
-      "bottom": 120
+      "left": -9999,
+      "top": -9999
     }
   }
 }
