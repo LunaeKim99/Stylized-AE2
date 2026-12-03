@@ -3,8 +3,8 @@
   "includes": ["palette.json", "toolbox.json"],
   "widgets": {
     "verticalToolbar": {
-      "left": 3,
-      "top": 1
+      "left": -2,
+      "top": 6
     },
     "upgrades": {
       "$comment": "The upgrade panel found on some screens",
